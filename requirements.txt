@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+python-dotenv
+langchain-google-genai
+langsmith
+langchain_tavily
+langchain-mcp-adapters
+mcp
+langchain-core
+pypdf
+pymupdf
